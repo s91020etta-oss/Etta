@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>喵嗚！重慶之旅 2026</title>
+    <link href="https://fonts.googleapis.com/css2?family=Gaegu:wght@400;700&family=Noto+Sans+TC:wght@400;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        :root {
+            --sketch-color: #5d4037;
+            --bg-color: #fff9f0;
+            --accent-color: #ffcc80;
+        }
+
+        body {
+            font-family: 'Noto Sans TC', sans-serif;
+            background-color: var(--bg-color);
+            color: var(--sketch-color);
+            padding-bottom: 80px; /* 為底部導航留空間 */
+        }
+
+        .handwritten {
+            font-family: 'Gaegu', cursive;
+        }
+
+        /* 手繪風格邊框與陰影 */
+        .sketch-card {
+            background: white;
+            border: 2px solid var(--sketch-color);
+            border-radius: 255px 15px 225px 15px/15px 225px 15px 255px;
+            box-shadow: 4px 4px 0px rgba(93, 64, 55, 0.2);
+            transition: transform 0.2s;
+        }
+
+        .sketch-card:active {
+            transform: scale(0.98);
+        }
+
+        .btn-sketch {
+            border: 2px solid var(--sketch-color);
+            border-radius: 10px 20px 10px 20px;
+            padding: 8px 16px;
+            background: var(--accent-color);
+            font-weight: bold;
+            display: inline-block;
+        }
+
+        /* 導航列 */
+        .nav-active {
+            color: #d87d4a;
+            transform: translateY(-5px);
+        }
+
+        /* 隱藏 Section */
+        .page-section {
+            display: none;
+        }
+        .page-section.active {
+            display: block;
+            animation: fadeIn 0.4s ease-out;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* 地圖容器 */
+        .map-container iframe {
+            width: 100%;
+            height: 200px;
+            border-radius: 15px;
+            border: 2px solid var(--sketch-color);
+        }
+    </style>
+</head>
+<body>
+
+    <header class="p-4 text-center">
+        <h1 class="text-3xl font-bold handwritten flex justify-center items-center gap-2">
+            <i class="fas fa-cat text-2xl"></i> 2026 重慶冒險記 <i class="fas fa-paw"></i>
+        </h1>
+        <p class="text-sm opacity-70">2026/02/24 - 03/02</p>
+    </header>
+
+    <main class="px-4" id="main-content">
+        
+        <section id="page-plan" class="page-section active">
+            <h2 class="text-xl font-bold mb-4"><i class="fas fa-calendar-day"></i> 行程表</h2>
+            
+            <div class="sketch-card p-4 mb-6 bg-blue-50">
+                <h3 class="font-bold border-b border-dashed border-gray-400 mb-2">✈️ 航班 & 接送</h3>
+                <div class="text-sm space-y-2">
+                    <p><strong>2/24 去程：</strong><br>CX470 TPE 08:20 ➔ HKG 10:30<br>CX996 HKG 13:25 ➔ CKG 16:05</p>
+                    <p class="text-orange-600 font-bold bg-white p-2 rounded border border-orange-200">
+                        🚗 接機：渝AFS2707 (刘李海) PIN: 2965
+                    </p>
+                    <hr>
+                    <p><strong>3/02 回程：</strong><br>CX945 CKG 11:55 ➔ HKG 14:25<br>CX472 HKG 15:45 ➔ TPE 17:35</p>
+                    <p class="text-orange-600 font-bold bg-white p-2 rounded border border-orange-200">
+                        🚗 送機：渝AAZ1001 (sunxin) PIN: 9004
+                    </p>
+                </div>
+            </div>
+
+            <div class="sketch-card p-4 mb-6 bg-yellow-50">
+                <h3 class="font-bold border-b border-dashed border-gray-400 mb-2">🏨 住宿資訊</h3>
+                <p class="text-sm italic">泊瑞星空觀景酒店 (解放碑商圈)</p>
+                <p class="text-xs">渝中區解放碑街道八一路5號 (附早餐)</p>
+                <a href="https://www.google.com/maps/search/泊瑞星空觀景酒店" class="btn-sketch text-xs mt-2 py-1">開啟導航</a>
+            </div>
+
+            <div class="space-y-4">
+                <div class="flex gap-3">
+                    <div class="handwritten text-xl font-bold pt-2">D1</div>
+                    <div class="sketch-card p-4 flex-1">
+                        <p class="font-bold">抵達重慶 / 羅漢寺</p>
+                        <p class="text-sm text-gray-600">晚餐: 慈記外婆橋、三樣子甜點</p>
+                    </div>
+                </div>
+                <div class="flex gap-3">
+                    <div class="handwritten text-xl font-bold pt-2">D2</div>
+                    <div class="sketch-card p-4 flex-1">
+                        <p class="font-bold">山城步道 & 十八梯</p>
+                        <p class="text-sm text-gray-600">打車: 嘉實養老院。湖廣會館、來福士、洪崖洞 (19:00點燈)。</p>
+                        <p class="text-orange-600 text-xs font-bold mt-1">PopMART / 肉你好</p>
+                    </div>
+                </div>
+                <div class="flex gap-3">
+                    <div class="handwritten text-xl font-bold pt-2">D3</div>
+                    <div class="sketch-card p-4 flex-1 border-l-4 border-l-orange-400">
+                        <p class="font-bold">李子垻 & 重慶動物園</p>
+                        <p class="text-sm text-gray-600">2號線臨江門➔魚洞 (第1節車廂)。鵝岭二廠、光環購物公園。</p>
+                    </div>
+                </div>
+                <div class="flex gap-3">
+                    <div class="handwritten text-xl font-bold pt-2">D4</div>
+                    <div class="sketch-card p-4 flex-1">
+                        <p class="font-bold">瓷器口古鎮</p>
+                        <p class="text-sm text-gray-600">寶輪寺祈福。晚上看戲：重慶1949。</p>
+                        <p class="text-red-500 text-xs font-bold mt-1">⚠️ 門口算命別去！</p>
+                    </div>
+                </div>
+                <div class="flex gap-3">
+                    <div class="handwritten text-xl font-bold pt-2">D5</div>
+                    <div class="sketch-card p-4 flex-1">
+                        <p class="font-bold">兩江小渡 & 長江索道</p>
+                        <p class="text-sm text-gray-600">彈子石老街、下浩里。20:30 洪崖洞無人機。</p>
+                    </div>
+                </div>
+                <div class="flex gap-3">
+                    <div class="handwritten text-xl font-bold pt-2">D6</div>
+                    <div class="sketch-card p-4 flex-1">
+                        <p class="font-bold">仙女山之旅</p>
+                        <p class="text-sm text-gray-600">大自然的懷抱。</p>
+                    </div>
+                </div>
+                <div class="flex gap-3 pb-8">
+                    <div class="handwritten text-xl font-bold pt-2">D7</div>
+                    <div class="sketch-card p-4 flex-1">
+                        <p class="font-bold">收心回家</p>
+                        <p class="text-sm text-gray-600">準備前往機場。</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="page-guide" class="page-section">
+            <h2 class="text-xl font-bold mb-4"><i class="fas fa-map-marked-alt"></i> 深度導覽</h2>
+            
+            <div class="space-y-6">
+                <article class="sketch-card p-4">
+                    <h3 class="text-lg font-bold text-orange-700">羅漢寺 (Lohan Temple)</h3>
+                    <p class="text-sm my-2">隱身在摩天大樓間的千年古剎，也是電影《瘋狂的石頭》拍攝地。這裡最有名的是 500 尊神態各異的羅漢像。</p>
+                    <div class="map-container mb-2">
+                        <iframe src="https://www.openstreetmap.org/export/embed.html?bbox=106.577,29.563,106.583,29.567&layer=mapnik"></iframe>
+                    </div>
+                </article>
+
+                <article class="sketch-card p-4">
+                    <h3 class="text-lg font-bold text-orange-700">下浩里老街</h3>
+                    <p class="text-sm my-2">比起商業化的老街，這裡保留了更多山城原有的坡地建築景觀，是攝影愛好者的天堂。</p>
+                    <div class="map-container mb-2">
+                        <iframe src="https://www.openstreetmap.org/export/embed.html?bbox=106.587,29.547,106.593,29.551&layer=mapnik"></iframe>
+                    </div>
+                </article>
+
+                <article class="sketch-card p-4">
+                    <h3 class="text-lg font-bold text-orange-700">仙女山</h3>
+                    <p class="text-sm my-2">被譽為「東方瑞士」，擁有高山草原風光，冬季可能會有積雪。是重慶市民避暑與賞雪的首選。</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="page-wallet" class="page-section">
+            <h2 class="text-xl font-bold mb-4"><i class="fas fa-wallet"></i> 記帳 & 匯率</h2>
+            
+            <div class="sketch-card p-4 mb-6">
+                <p class="text-xs mb-1">即時匯率換算 (自訂匯率 1 RMB = <input type="number" id="rate-input" value="4.5" class="w-10 border-b border-gray-400 text-center"> TWD)</p>
+                <div class="flex gap-2 mb-2">
+                    <input type="text" id="calc-input" placeholder="輸入算式 如: 50+10*2" class="flex-1 border p-2 rounded text-sm">
+                    <button onclick="calculateCurrency()" class="btn-sketch py-2 px-4">=</button>
+                </div>
+                <p class="text-lg font-bold text-right" id="calc-result">≈ 0 TWD</p>
+            </div>
+
+            <div class="sketch-card p-4">
+                <h3 class="font-bold mb-3">新增消費</h3>
+                <div class="space-y-3">
+                    <input type="text" id="expense-item" placeholder="品項名稱" class="w-full border p-2 rounded text-sm">
+                    <input type="number" id="expense-amount" placeholder="人民幣金額" class="w-full border p-2 rounded text-sm">
+                    <div class="flex items-center gap-2">
+                        <label class="btn-sketch cursor-pointer text-xs bg-gray-100">
+                            <i class="fas fa-camera"></i> 拍收據
+                            <input type="file" id="expense-photo" accept="image/*" class="hidden" onchange="handleImageUpload(event)">
+                        </label>
+                        <div id="photo-preview" class="w-12 h-12 border rounded hidden overflow-hidden"></div>
+                    </div>
+                    <button onclick="addExpense()" class="w-full btn-sketch">儲存紀錄</button>
+                </div>
+
+                <hr class="my-4 border-dashed">
+                
+                <div id="expense-list" class="space-y-3">
+                    </div>
+            </div>
+        </section>
+
+        <section id="page-lists" class="page-section">
+            <h2 class="text-xl font-bold mb-4"><i class="fas fa-tasks"></i> 行前 & 備忘</h2>
+            
+            <div class="sketch-card p-4 mb-6">
+                <h3 class="font-bold mb-2">行前準備 CheckList</h3>
+                <div id="checklist-container" class="space-y-2">
+                    </div>
+            </div>
+
+            <div class="sketch-card p-4">
+                <h3 class="font-bold mb-2">個人備忘錄</h3>
+                <textarea id="memo-input" rows="3" class="w-full border p-2 rounded text-sm mb-2" placeholder="輸入內容...網址會自動轉連結"></textarea>
+                <button onclick="saveMemo()" class="btn-sketch text-xs">儲存備忘</button>
+                <div id="memo-display" class="mt-4 text-sm whitespace-pre-wrap"></div>
+            </div>
+        </section>
+
+        <section id="page-info" class="page-section">
+            <h2 class="text-xl font-bold mb-4"><i class="fas fa-info-circle"></i> 旅遊資訊</h2>
+            
+            <div class="space-y-4">
+                <div class="sketch-card p-4 bg-red-50">
+                    <h3 class="font-bold mb-1">🚨 緊急聯絡</h3>
+                    <p class="text-sm">報警：110</p>
+                    <p class="text-sm">救護車：120</p>
+                    <p class="text-sm">海基會緊急服務：+886-2-25339995</p>
+                </div>
+
+                <div class="sketch-card p-4">
+                    <h3 class="font-bold mb-1">☀️ 天氣觀測</h3>
+                    <a href="https://www.qweather.com/weather/chongqing-101040100.html" class="text-blue-500 underline text-sm">和風天氣 - 重慶預報</a>
+                </div>
+
+                <div class="sketch-card p-4">
+                    <h3 class="font-bold mb-1">💡 小提醒</h3>
+                    <ul class="text-sm list-disc list-inside">
+                        <li>重慶地勢起伏大，穿好走的鞋。</li>
+                        <li>2-3月較濕冷，帽子必備。</li>
+                        <li>大部分地方使用支付寶/微信支付。</li>
+                        <li>隨身攜帶台胞證以備查驗。</li>
+                    </ul>
+                </div>
+
+                <div class="p-8 text-center opacity-50">
+                    <i class="fas fa-cat fa-3x mb-2"></i>
+                    <p class="text-xs">祝旅途愉快，喵！</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <nav class="fixed bottom-0 left-0 right-0 bg-white border-t-2 border-sketch-color flex justify-around p-2 pb-4 z-50">
+        <button onclick="showSection('page-plan')" class="flex flex-col items-center nav-item nav-active" id="nav-plan">
+            <i class="fas fa-map"></i><span class="text-xs">行程</span>
+        </button>
+        <button onclick="showSection('page-guide')" class="flex flex-col items-center nav-item" id="nav-guide">
+            <i class="fas fa-book-open"></i><span class="text-xs">導覽</span>
+        </button>
+        <button onclick="showSection('page-wallet')" class="flex flex-col items-center nav-item" id="nav-wallet">
+            <i class="fas fa-coins"></i><span class="text-xs">記帳</span>
+        </button>
+        <button onclick="showSection('page-lists')" class="flex flex-col items-center nav-item" id="nav-lists">
+            <i class="fas fa-check-square"></i><span class="text-xs">清單</span>
+        </button>
+        <button onclick="showSection('page-info')" class="flex flex-col items-center nav-item" id="nav-info">
+            <i class="fas fa-info-circle"></i><span class="text-xs">資訊</span>
+        </button>
+    </nav>
+
+    <script>
+        // --- 頁面切換 ---
+        function showSection(id) {
+            document.querySelectorAll('.page-section').forEach(s => s.classList.remove('active'));
+            document.getElementById(id).classList.add('active');
+            
+            document.querySelectorAll('.nav-item').forEach(i => i.classList.remove('nav-active'));
+            document.getElementById('nav-' + id.split('-')[1]).classList.add('nav-active');
+            window.scrollTo(0, 0);
+        }
+
+        // --- 匯率與記帳 ---
+        let currentPhotoBase64 = null;
+
+        function calculateCurrency() {
+            const exp = document.getElementById('calc-input').value;
+            const rate = parseFloat(document.getElementById('rate-input').value) || 4.5;
+            try {
+                // 安全評估簡單算式
+                const result = eval(exp.replace(/[^0-9+\-*/().]/g, ''));
+                if (result !== undefined) {
+                    document.getElementById('calc-result').innerText = `≈ ${(result * rate).toFixed(0)} TWD`;
+                }
+            } catch (e) {
+                document.getElementById('calc-result').innerText = "算式錯誤";
+            }
+        }
+
+        async function handleImageUpload(e) {
+            const file = e.target.files[0];
+            if (!file) return;
+
+            // 圖片壓縮
+            const reader = new FileReader();
+            reader.onload = function(event) {
+                const img = new Image();
+                img.onload = function() {
+                    const canvas = document.createElement('canvas');
+                    const MAX_WIDTH = 300;
+                    const scaleSize = MAX_WIDTH / img.width;
+                    canvas.width = MAX_WIDTH;
+                    canvas.height = img.height * scaleSize;
+                    const ctx = canvas.getContext('2d');
+                    ctx.drawImage(img, 0, 0, canvas.width, canvas.height);
+                    currentPhotoBase64 = canvas.toDataURL('image/jpeg', 0.7);
+                    
+                    const preview = document.getElementById('photo-preview');
+                    preview.innerHTML = `<img src="${currentPhotoBase64}" class="w-full h-full object-cover">`;
+                    preview.classList.remove('hidden');
+                };
+                img.src = event.target.result;
+            };
+            reader.readAsDataURL(file);
+        }
+
+        function addExpense() {
+            const item = document.getElementById('expense-item').value;
+            const amount = document.getElementById('expense-amount').value;
+            if (!item || !amount) return;
+
+            const rate = parseFloat(document.getElementById('rate-input').value) || 4.5;
+            const expense = {
+                id: Date.now(),
+                item,
+                amount: parseFloat(amount),
+                twd: (parseFloat(amount) * rate).toFixed(0),
+                photo: currentPhotoBase64
+            };
+
+            const expenses = JSON.parse(localStorage.getItem('trip_expenses') || '[]');
+            expenses.unshift(expense);
+            localStorage.setItem('trip_expenses', JSON.stringify(expenses));
+
+            // Reset UI
+            document.getElementById('expense-item').value = '';
+            document.getElementById('expense-amount').value = '';
+            document.getElementById('photo-preview').classList.add('hidden');
+            currentPhotoBase64 = null;
+            
+            renderExpenses();
+        }
+
+        function renderExpenses() {
+            const expenses = JSON.parse(localStorage.getItem('trip_expenses') || '[]');
+            const container = document.getElementById('expense-list');
+            container.innerHTML = expenses.map(ex => `
+                <div class="flex items-center gap-3 bg-gray-50 p-2 rounded-lg text-sm border">
+                    ${ex.photo ? `<img src="${ex.photo}" class="w-10 h-10 rounded object-cover shadow">` : `<div class="w-10 h-10 bg-gray-200 rounded flex items-center justify-center"><i class="fas fa-receipt text-gray-400"></i></div>`}
+                    <div class="flex-1">
+                        <div class="font-bold">${ex.item}</div>
+                        <div class="text-xs text-gray-500">¥${ex.amount} ➔ NT$${ex.twd}</div>
+                    </div>
+                    <button onclick="deleteExpense(${ex.id})" class="text-red-300 px-2"><i class="fas fa-trash"></i></button>
+                </div>
+            `).join('');
+        }
+
+        function deleteExpense(id) {
+            let expenses = JSON.parse(localStorage.getItem('trip_expenses') || '[]');
+            expenses = expenses.filter(ex => ex.id !== id);
+            localStorage.setItem('trip_expenses', JSON.stringify(expenses));
+            renderExpenses();
+        }
+
+        // --- Checklist 功能 ---
+        const initialItems = ["護照", "台胞證", "人民幣", "充電線", "愉快的心", "帽子(冷)", "雨具"];
+        
+        function initChecklist() {
+            let list = JSON.parse(localStorage.getItem('trip_checklist'));
+            if (!list) {
+                list = initialItems.map(text => ({ text, checked: false }));
+                localStorage.setItem('trip_checklist', JSON.stringify(list));
+            }
+            renderChecklist();
+        }
+
+        function renderChecklist() {
+            const list = JSON.parse(localStorage.getItem('trip_checklist'));
+            const container = document.getElementById('checklist-container');
+            container.innerHTML = list.map((item, idx) => `
+                <label class="flex items-center gap-3 p-1">
+                    <input type="checkbox" ${item.checked ? 'checked' : ''} onchange="toggleCheck(${idx})" class="w-5 h-5 accent-orange-500">
+                    <span class="${item.checked ? 'line-through opacity-50' : ''}">${item.text}</span>
+                </label>
+            `).join('');
+        }
+
+        function toggleCheck(idx) {
+            const list = JSON.parse(localStorage.getItem('trip_checklist'));
+            list[idx].checked = !list[idx].checked;
+            localStorage.setItem('trip_checklist', JSON.stringify(list));
+            renderChecklist();
+        }
+
+        // --- 備忘錄與自動連結 ---
+        function saveMemo() {
+            const content = document.getElementById('memo-input').value;
+            localStorage.setItem('trip_memo', content);
+            renderMemo();
+        }
+
+        function renderMemo() {
+            const content = localStorage.getItem('trip_memo') || '';
+            document.getElementById('memo-input').value = content;
+            
+            // 將 URL 轉換為按鈕
+            const urlRegex = /(https?:\/\/[^\s]+)/g;
+            const linkedContent = content.replace(urlRegex, function(url) {
+                return `<br><a href="${url}" target="_blank" class="btn-sketch text-xs my-1 bg-blue-100"><i class="fas fa-external-link-alt"></i> 開啟連結</a><br>`;
+            });
+            document.getElementById('memo-display').innerHTML = linkedContent;
+        }
+
+        // --- 初始化 ---
+        window.onload = () => {
+            renderExpenses();
+            initChecklist();
+            renderMemo();
+        };
+    </script>
+</body>
+</html>
